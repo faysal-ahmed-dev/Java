@@ -18,6 +18,13 @@ public class Car {
     public String getColor(){
         return color;
     }
+    public void setColor(String color){
+        if(color.equalsIgnoreCase("Yellow")){
+            System.out.println("Yellow is not good, set another");
+        }else {
+            this.color = color;
+        }
+    }
 
     public String getModel(){
         return model;

@@ -10,5 +10,8 @@ public class TestGetterSetter {
         System.out.println(car.getColor());
         System.out.println(car.getModel());
         System.out.println(car.topspeed);
+
+        car.setColor("Yellow");
+        System.out.println(car.getColor());
     }
 }
