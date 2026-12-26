@@ -1,7 +1,7 @@
 package com.vehicle;
 
 public class TwoWheeler extends Vehicle{
-    TwoWheeler(){
+    public TwoWheeler(){
         this.wheel = 2;
         this.passenger = 2;
     }

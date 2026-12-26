@@ -2,7 +2,7 @@ package com.vehicle;
 
 public class Vehicle {
     public int wheel = 4;
-    public int passenger = 4;
+    protected int passenger = 4;
     public String driver;
 
     public void drive(){
